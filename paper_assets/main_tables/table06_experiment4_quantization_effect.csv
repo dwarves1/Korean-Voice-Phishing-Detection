@@ -1,0 +1,7 @@
+﻿Metric,FP32,INT8,Change/preservation,Main note
+Weight size (MB),422.0,177.4,-58.0%,INT8 reduced model storage substantially.
+CPU mean latency (ms),394.8,268.8,-31.9%,INT8 improved CPU mean latency in the Colab proxy.
+CPU p95 latency (ms),906.2,647.5,-28.6%,Tail latency improved but remained above the strict 500 ms target.
+Clean combined F1,1.000,1.000,100.0%,Clean-set F1 was preserved after quantization.
+STT-stress F1,1.000,1.000,100.0%,Stress-set F1 was preserved under the simulated STT condition.
+Hard-negative FPR,0.000,0.000,No increase,Hard-negative false positives did not increase.

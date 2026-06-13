@@ -1,0 +1,8 @@
+﻿Analysis,Condition,Metric,Value,Main implication
+Hard-negative FPR,"Pruned, original-only training",FPR,0.000,No hard-negative false positives in this split.
+Hard-negative FPR,"Pruned, phishing augmentation only",FPR,0.783,Phishing-only augmentation produced severe hard-negative false positives.
+Hard-negative FPR,"Pruned, phishing augmentation + hard negatives",FPR,0.000,Adding hard-negative normal calls removed the observed false positives.
+Hard-negative FPR,"Normalized, phishing augmentation only",FPR,0.717,Normalization alone did not remove hard-negative artifact risk.
+Source prediction,Raw text,Accuracy,0.995,Source labels remained almost perfectly separable.
+Source prediction,Normalized text,Accuracy,0.995,Normalization did not reduce source separability.
+Source prediction,Pruned text,Accuracy,0.995,Pruning still retained source-specific cues; interpret with artifact-control caveats.

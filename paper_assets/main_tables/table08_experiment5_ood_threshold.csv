@@ -1,0 +1,3 @@
+﻿Model variant,Threshold,Clean ID acceptance,OOD rejection,OOD safe-handled,Hard-neg FPR,Normal FPR,Phishing miss rate,Direct phishing detection,Meets constraints
+FP32 reference,0.950,0.995,0.179,0.761,0.000,0.000,0.000,0.983,Yes
+INT8 dynamic,0.930,0.995,0.150,0.688,0.000,0.000,0.000,0.983,Yes

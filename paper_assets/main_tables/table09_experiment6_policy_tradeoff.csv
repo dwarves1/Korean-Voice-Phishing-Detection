@@ -1,0 +1,5 @@
+﻿Strategy,Accuracy,Precision,Recall,F1,Normal FPR,Phishing FNR,Hard-neg FPR,OOD safe-handled,Cloud escalation,Recommended
+Hybrid balanced,0.967,0.895,0.993,0.941,0.043,0.007,0.000,0.944,0.349,Yes
+Hybrid conservative,0.869,0.672,1.000,0.804,0.178,0.000,0.000,0.718,0.185,No
+Hybrid safety-first,0.815,0.596,0.949,0.732,0.234,0.051,0.383,0.944,0.772,No
+SLM-only INT8,0.823,0.624,0.847,0.718,0.186,0.153,0.000,0.611,0.000,No

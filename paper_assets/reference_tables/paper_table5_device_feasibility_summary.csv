@@ -1,0 +1,7 @@
+﻿criterion,threshold,observed,passed,paper_note
+CPU proxy p95 latency below 500 ms,< 500 ms,647.4648729833272,False,Repeated Colab CPU proxy result; real smartphone measurement should be reported separately if available.
+Weight size reduction above 50%,>= 50%,57.95501620663397,True,Relative compression effect of INT8 dynamic quantization.
+Absolute INT8 weight size below 150 MB,< 150 MB,177.4313039779663,False,Strict low-storage deployment criterion; failure means additional compression may be needed.
+Clean F1 preservation above 95%,>= 95%,100.0,True,Compared on clean_combined_test.
+STT stress-test F1 preservation above 95%,>= 95%,100.0,True,Target WER20; actual mean approx WER 30.1%.
+Hard negative FPR below 5%,< 5%,0.0,True,False positive rate on synthetic hard-negative normal calls.

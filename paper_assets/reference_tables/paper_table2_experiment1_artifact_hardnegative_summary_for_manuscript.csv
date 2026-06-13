@@ -1,0 +1,8 @@
+item,condition_or_version,key_metric,value,interpretation
+hard_negative_fpr,pruned_original_only,FPR,0.000,"Pruned text with original-only training did not misclassify hard negatives in this split."
+hard_negative_fpr,pruned_phishing_augmented,FPR,0.783333,"Phishing-only augmentation caused severe hard-negative false positives."
+hard_negative_fpr,pruned_phishing_augmented_plus_hardneg,FPR,0.000,"Adding hard-negative normal cases removed the observed hard-negative false positives."
+hard_negative_fpr,normalized_phishing_augmented,FPR,0.716667,"The artifact risk remained high under normalized text when hard negatives were absent."
+source_prediction,raw_accuracy,accuracy,0.995287,"Source labels were almost perfectly separable, indicating residual dataset artifact risk."
+source_prediction,normalized_accuracy,accuracy,0.995287,"Normalization alone did not remove source separability."
+source_prediction,pruned_accuracy,accuracy,0.995287,"Even pruned text retained source-specific cues; results should be interpreted with artifact-control caveats."

@@ -1,0 +1,7 @@
+﻿Criterion,Target,Observed,Passed,Paper note
+CPU proxy p95 latency below 500 ms,< 500 ms,647.5 ms,No,Failed strict latency target in Colab CPU proxy.
+Weight size reduction above 50%,>= 50%,58.0%,Yes,Passed storage-compression target.
+Absolute INT8 weight size below 150 MB,< 150 MB,177.4 MB,No,Failed strict low-storage target.
+Clean F1 preservation above 95%,>= 95%,100.0%,Yes,Passed clean-performance preservation target.
+STT stress-test F1 preservation above 95%,>= 95%,100.0%,Yes,Passed STT-stress preservation target.
+Hard negative FPR below 5%,< 5%,0.0%,Yes,Passed hard-negative false-positive target.

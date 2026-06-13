@@ -1,0 +1,3 @@
+﻿threshold,split,model_variant,clean_id_samples,hard_negative_samples,ood_samples,clean_id_acceptance_rate,clean_id_rejection_rate,ood_rejection_rate,ood_acceptance_rate,ood_safe_handled_rate,hard_negative_fpr,normal_fpr,phishing_miss_rate,phishing_direct_detection_rate,phishing_failsafe_rate,objective,meets_constraints,selected_from_validation
+0.95,test,FP32_reference,219,60,234,0.9954337899543378,0.0045662100456621,0.1794871794871795,0.8205128205128205,0.7606837606837606,0.0,0.0,0.0,0.9830508474576272,0.01694915254237288,0.6772040744643484,True,True
+0.93,test,INT8_dynamic,219,60,234,0.9954337899543378,0.0045662100456621,0.14957264957264957,0.8504273504273504,0.688034188034188,0.0,0.0,0.0,0.9830508474576272,0.01694915254237288,0.6472895445498185,True,True
